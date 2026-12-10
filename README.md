@@ -1,18 +1,11 @@
 # Hershey — A Fable Inspired by a True Story
 
-Repository for the interactive edition of Hershey.
-
 ## Release status
 
-MVP 0.32 (Cinematic Finale) is the validated release candidate. MVP 0.31 is retained as a fallback. Both original offline ZIP packages passed integrity checks, and both HTML editions passed initial Chromium checks for navigation, color mode, music playback, scene navigation, mute and Escape. The 0.32 edition additionally passed pause, seek and responsive viewport checks. The narrative artwork and original soundtrack are preserved. The closing heading changes to A New Beginning.
-
-The interactive book files are not yet uploaded. Physical iOS/Safari and live publication remain to be verified.
+MVP 0.32 Cinematic Edition is the current release. `index.html` and `Hershey.html` point to the identical original HTML (Git blob SHA `1bfea3a96d4161b8610008fe464a59ea3cdbc180`). The original soundtrack `A-Light-Waiting-for-Him.mp3` is also preserved. MVP 0.31 remains available in the original offline package outside this repository.
 
 ## Deployment
 
-1. Upload the original MVP 0.32 HTML as `index.html` in the root of `main`.
-2. Upload the original MVP 0.31 HTML as `Hershey-MVP-031.html` for fallback, and the original `A-Light-Waiting-for-Him.mp3` soundtrack.
-3. Configure GitHub Pages to deploy from the `main` branch, root folder.
-4. Verify the public URL, navigation, audio and mobile layout before sharing or generating a QR code.
+GitHub Pages should publish from `main`, root folder. `.nojekyll` disables Jekyll processing. The expected public URL is https://ocarrenog.github.io/hershey-story/ . Live deployment and physical Safari/iOS testing remain to be confirmed.
 
-Expected project URL (not yet verified live): https://ocarrenog.github.io/hershey-story/
+The interactive edition is self-contained, with embedded illustrations and soundtrack.
