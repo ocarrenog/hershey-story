@@ -1,0 +1,10 @@
+HERSHEY — MVP 0.32 / Cinematic Finale
+
+1. Extract all files.
+2. Open Hershey.html in Chrome or Edge. Internet is not needed.
+3. Navigate manually through the book. On the last spread, click Play Finale after finishing your talk.
+4. The 50-second finale starts with The Revelation, then the transition, credits and fade to black.
+5. Move the mouse or tap to reveal controls; Space pauses/resumes (unless a control is focused), arrows change scenes and Esc returns to the book.
+6. Fullscreen is optional; use the browser if the button is unavailable.
+
+The original 28 story pages are preserved except for the closing heading (A New Beginning). Approved credit artwork and the original soundtrack are preserved.
